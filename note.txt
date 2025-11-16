@@ -1,0 +1,23 @@
+AGC DDG CJS — Plug & Play (full, HTML template)
+
+Install deps:
+  npm i --production
+
+Start (PM2):
+  pm2 start ecosystem.config.cjs
+  pm2 list
+  pm2 logs app-<folder> --lines 100
+  pm2 logs worker-injector-<folder> --lines 100
+
+Access:
+  http://IP:PORT/healthz
+  http://IP:PORT/sitemap.xml
+  http://IP:PORT/search/cara-makan-nasi
+
+Tools:
+  node TOOLS/inject.add.cjs DATA/keywords.txt
+  node TOOLS/inject.add.cjs --kw "kata baru"
+  node TOOLS/purge-article.cjs <slug>
+
+Edit config:
+  CONFIG/WEB.js (minimal) — protocol/port, base path, PAS/FAQ, image sizes, etc.

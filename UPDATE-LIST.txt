@@ -1,0 +1,18 @@
+FIX V2.1:
+- Schema
+- Etag 304 Not Modified bot only
+- Bad bot block
+- Janitor
+- Fitur Ads ( 20 Sept )
+- Fitur fix Worker Injector ( 20 Sept )
+=====================
+
+FIX V.3 19 OKTOBER 2025
+
+- Sitemap ( non-news )
+- IndexNow Bing
+ # Create API KEY IndexNow
+
+1. https://www.bing.com/indexnow/getstarted
+2. Create api_key.txt di folder WWW ( api_key sesuai dengan api key yang di generate di https://www.bing.com/indexnow/getstarted )
+3. Google Trends All Country ( sumber keyword )

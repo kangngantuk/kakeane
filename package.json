@@ -1,0 +1,16 @@
+{
+  "name": "agc-gwall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AGC GWALL PANEN DOLLAR SAMBIL NGOPI",
+  "type": "commonjs",
+  "main": "app.js",
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "cheerio": "^1.1.2",
+    "compression": "^1.7.4",
+    "escape-html": "^1.0.3",
+    "express": "^4.19.2",
+    "lmdb": "^3.0.11"
+  }
+}
